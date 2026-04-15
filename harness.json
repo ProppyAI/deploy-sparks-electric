@@ -1,6 +1,6 @@
 {
   "vertical": "electrical",
-  "client": "",
+  "client": "sparks-electric",
   "modules": {
     "enabled": [
       "estimator",
