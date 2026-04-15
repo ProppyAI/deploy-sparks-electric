@@ -10,7 +10,10 @@
       "permit-tracker",
       "nec-compliance",
       "crew-manager",
-      "material-pricer"
+      "material-pricer",
+      "content-engine",
+      "social-media",
+      "marketing"
     ],
     "config": {
       "estimator": {
